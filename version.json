@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.3",
+  "latestVersion": "1.7.4",
   "releaseDate": "28/11/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.3 - Tự Động Bắt Thẻ CFexpress Cắm Sẵn & Fix Điều Hướng / Esc Xem Ảnh",
-  "changelog": "• 🚀 TỰ ĐỘNG NHẬN DIỆN THẺ CFEXPRESS TYPE B & THẺ CẮM SẴN: Tự động phát hiện và kích hoạt bảng đổ thẻ ngay khi mở ứng dụng nếu thẻ nhớ máy ảnh (exFAT/FAT32/DCIM) đã được cắm sẵn từ trước; tối ưu bắt sóng USB cho chip cầu NVMe CFexpress Type B.\n• 🖼️ SỬA TRIỆT ĐỂ CHẾ ĐỘ XEM LỚN (IMAGEVIEWER): Khắc phục lỗi kẹt ảnh cũ khi bấm nút di chuyển hoặc phím mũi tên; sửa lỗi phím Esc và Enter không đóng được trình xem ảnh.\n• 🔄 TỰ ĐỘNG XOAY DỌC ẢNH CHỤP ĐỨNG (PORTRAIT MODE): Đồng bộ góc xoay EXIF trực tiếp từ ảnh RAW (.NEF, .CR2, .CR3, .ARW,...) và JPG, hỗ trợ phím R xoay nhanh 90°.\n• 🔒 AUTO-EJECT AN TOÀN CHO THẺ CFEXPRESS & BOX NVME: Tích hợp cơ chế ngắt kết nối an toàn chuẩn Windows Shell Eject native chống sốc thẻ nhớ.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.3/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "title": "Chép Thẻ Nhanh Pro v1.7.4 - Fix Tự Bật Quét Ổ Cứng Trong Máy & Sửa Xoay Dọc Ảnh RAW & Hỗ Trợ Tải Drive Công Khai",
+  "changelog": "• 🛡️ CHỐNG TỰ ĐỘNG BẬT QUÉT Ổ CỨNG TRONG MÁY (HOTFIX): Loại bỏ hoàn toàn lỗi ngộ nhận các phân vùng ổ cứng nội bộ (I:, F:, H:, E:,...) thành thẻ nhớ; chỉ kích hoạt khi cắm đúng thẻ nhớ máy ảnh thật (exFAT/FAT32 có thư mục DCIM).\n• 🔄 SỬA TRIỆT ĐỂ LỖI ẢNH XOAY NGANG TRONG TAB 2: Nâng cấp bộ giải mã RAW C++ Sharp, trích xuất chuẩn xác EXIF Orientation của ảnh chân dung (.NEF, .CR2, .CR3, .ARW,...), giúp ảnh xem nét cao và toàn màn hình luôn xoay đứng chuẩn xác 100% như ảnh thu nhỏ.\n• ⌨️ KHẮC PHỤC PHÍM TẮT XEM ẢNH: Phím mũi tên (Trái/Phải/Lên/Xuống), Space, PageDown/PageUp và phím Esc/Enter hoạt động mượt mà tức thì.\n• ☁️ NÂNG CẤP DRIVER PRO (GOOGLE DRIVE): Bổ sung hỗ trợ tải trực tiếp tệp công khai mà không bắt buộc đăng nhập tài khoản; kiểm tra dung lượng thực tế để loại trừ lỗi báo tải thành công file 0 KB; lưu tệp mặc định vào thư mục Downloads chuẩn của máy.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.4/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
