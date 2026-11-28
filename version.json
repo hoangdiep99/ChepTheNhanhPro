@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.4",
+  "latestVersion": "1.7.5",
   "releaseDate": "28/11/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.4 - Fix Tự Bật Quét Ổ Cứng Trong Máy & Sửa Xoay Dọc Ảnh RAW & Hỗ Trợ Tải Drive Công Khai",
-  "changelog": "• 🛡️ CHỐNG TỰ ĐỘNG BẬT QUÉT Ổ CỨNG TRONG MÁY (HOTFIX): Loại bỏ hoàn toàn lỗi ngộ nhận các phân vùng ổ cứng nội bộ (I:, F:, H:, E:,...) thành thẻ nhớ; chỉ kích hoạt khi cắm đúng thẻ nhớ máy ảnh thật (exFAT/FAT32 có thư mục DCIM).\n• 🔄 SỬA TRIỆT ĐỂ LỖI ẢNH XOAY NGANG TRONG TAB 2: Nâng cấp bộ giải mã RAW C++ Sharp, trích xuất chuẩn xác EXIF Orientation của ảnh chân dung (.NEF, .CR2, .CR3, .ARW,...), giúp ảnh xem nét cao và toàn màn hình luôn xoay đứng chuẩn xác 100% như ảnh thu nhỏ.\n• ⌨️ KHẮC PHỤC PHÍM TẮT XEM ẢNH: Phím mũi tên (Trái/Phải/Lên/Xuống), Space, PageDown/PageUp và phím Esc/Enter hoạt động mượt mà tức thì.\n• ☁️ NÂNG CẤP DRIVER PRO (GOOGLE DRIVE): Bổ sung hỗ trợ tải trực tiếp tệp công khai mà không bắt buộc đăng nhập tài khoản; kiểm tra dung lượng thực tế để loại trừ lỗi báo tải thành công file 0 KB; lưu tệp mặc định vào thư mục Downloads chuẩn của máy.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.4/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "title": "Chép Thẻ Nhanh Pro v1.7.5 - Khắc Phục Triệt Để Chọn Nhầm Ổ Cứng Nội Bộ & Nâng Cấp Tải Google Drive Siêu Tốc",
+  "changelog": "• 🛡️ KHẮC PHỤC TRIỆT ĐỂ CHỌN NHẦM Ổ CỨNG TRONG MÁY: Chặn đứng tình trạng app tự động chọn phân vùng ổ cứng nội bộ (E:, F:, I:,...) làm nguồn thẻ; chỉ nhận thẻ nhớ thực sự (Removable / CFexpress Type B exFAT/FAT32 có thư mục DCIM).\n• 🚀 XEM TRƯỚC CÂY THƯ MỤC & LỌC FILE DRIVE TRƯỚC KHI TẢI: Hiển thị tổng số file, dung lượng (vd: 450 file · 6.4 GB), lọc nhanh theo loại tệp RAW, JPG, Video hoặc loại bỏ file rác trước khi tải.\n• 💾 LƯU HÀNG ĐỢI KHI TẮT APP & TẠM DỪNG / TIẾP TỤC (PAUSE/RESUME): Lưu toàn bộ tiến trình tải vào máy; khi tắt mở lại app vẫn giữ nguyên hàng đợi để tiếp tục tải tệp dở dang.\n• 📋 BẮT LINK TỰ ĐỘNG TỪ CLIPBOARD & KÉO THẢ (DRAG & DROP): Tự động nhận diện khi copy link Drive (Ctrl+C) hoặc kéo-thả link từ trình duyệt vào cửa sổ ứng dụng.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.5/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
