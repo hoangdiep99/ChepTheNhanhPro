@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.2",
+  "latestVersion": "1.7.3",
   "releaseDate": "28/11/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.2 - Tự Động Xoay Dọc Ảnh Chụp Đứng & Fix Phím Tắt Lên/Xuống",
-  "changelog": "• 🔄 TỰ ĐỘNG XOAY DỌC ẢNH CHỤP ĐỨNG (PORTRAIT MODE): Khắc phục triệt để hiện tượng ảnh chụp dọc bị hiển thị xoay ngang ở khung xem nét cao (FaceZoomPanel) và chế độ phóng to toàn màn hình (ImageViewer). Đồng bộ xoay EXIF trực tiếp từ ảnh RAW (Nikon NEF, Canon CR2/CR3, Sony ARW,...) và tích hợp phím tắt R / nút xoay thủ công 90° tiện lợi.\n• ⌨️ HOÀN THIỆN PHÍM TẮT ĐIỀU HƯỚNG MŨI TÊN LÊN / XUỐNG: Sửa lỗi phím mũi tên Lên/Xuống (ArrowUp / ArrowDown) không di chuyển giữa các hàng trong lưới ảnh (GridView) và trong khung xem lớn; tự động tính toán số cột theo độ phân giải màn hình và tự động cuộn đến ảnh được chọn mượt mà.\n• 🚀 TỰ ĐỘNG NHẬN DIỆN THẺ CFEXPRESS TYPE B, TYPE A & BOX SSD NVME: Đăng ký Win32 Device Notification (Disk & Volume) bắt trọn sự kiện cắm/rút trên đầu đọc USB, không sót thẻ khi cắm trước khi mở app.\n• 🔒 AUTO-EJECT AN TOÀN: Tích hợp cơ chế ngắt kết nối an toàn chuẩn Windows Shell Eject native chống sốc thẻ nhớ.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.2/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "title": "Chép Thẻ Nhanh Pro v1.7.3 - Tự Động Bắt Thẻ CFexpress Cắm Sẵn & Fix Điều Hướng / Esc Xem Ảnh",
+  "changelog": "• 🚀 TỰ ĐỘNG NHẬN DIỆN THẺ CFEXPRESS TYPE B & THẺ CẮM SẴN: Tự động phát hiện và kích hoạt bảng đổ thẻ ngay khi mở ứng dụng nếu thẻ nhớ máy ảnh (exFAT/FAT32/DCIM) đã được cắm sẵn từ trước; tối ưu bắt sóng USB cho chip cầu NVMe CFexpress Type B.\n• 🖼️ SỬA TRIỆT ĐỂ CHẾ ĐỘ XEM LỚN (IMAGEVIEWER): Khắc phục lỗi kẹt ảnh cũ khi bấm nút di chuyển hoặc phím mũi tên; sửa lỗi phím Esc và Enter không đóng được trình xem ảnh.\n• 🔄 TỰ ĐỘNG XOAY DỌC ẢNH CHỤP ĐỨNG (PORTRAIT MODE): Đồng bộ góc xoay EXIF trực tiếp từ ảnh RAW (.NEF, .CR2, .CR3, .ARW,...) và JPG, hỗ trợ phím R xoay nhanh 90°.\n• 🔒 AUTO-EJECT AN TOÀN CHO THẺ CFEXPRESS & BOX NVME: Tích hợp cơ chế ngắt kết nối an toàn chuẩn Windows Shell Eject native chống sốc thẻ nhớ.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.3/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
