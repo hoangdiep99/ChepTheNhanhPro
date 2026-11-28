@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.0",
-  "releaseDate": "17/11/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.0 - Chống Quá Nhiệt Box SSD NVMe (Thermal Guard) & Tự Động Khóa Nguồn USB 5.0V",
-  "changelog": "• 🛡️ CHỐNG NÓNG BOX SSD NVME (THERMAL GUARD - HÃM SỐC NHIỆT 15°C): Tính năng điều tiết vi mô (smart pacing) độc quyền cho các dòng Box SSD NVMe (Lexar E6, ROG Strix Arion, Orico, Acasis...). Chèn khoảng nghỉ vi mô sau các chu kỳ ghi liên tục và các file RAW dung lượng lớn, giúp vỏ nhôm kịp tản nhiệt, nhiệt độ giảm sâu từ 12°C - 15°C, chống sốc nhiệt gây ngắt kết nối hoặc rớt tốc độ.\n• ⚡ TỰ ĐỘNG KHÓA CÔNG SUẤT NGUỒN CỔNG USB KHI KHỞI ĐỘNG: Đảm bảo cổng USB luôn cấp đủ điện áp 5.0V và dòng tải tối đa 900mA, ngăn ngừa triệt để lỗi ngắt kết nối do Windows tự ý hạ điện năng.\n• 🛠️ NÂNG CAO ĐỘ ỔN ĐỊNH TOÀN DIỆN: Tối ưu hóa đa luồng Dispatcher UI, chống nghẽn bộ nhớ đệm và cải thiện tốc độ sao chép song song Dual-Copy.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "latestVersion": "1.7.1",
+  "releaseDate": "28/11/2026",
+  "title": "Chép Thẻ Nhanh Pro v1.7.1 - Tự Động Nhận Thẻ CFexpress Type B, Type A & NVMe SSD Box Cực Nhanh",
+  "changelog": "• 🚀 TỰ ĐỘNG NHẬN DIỆN THẺ CFEXPRESS TYPE B, TYPE A & BOX SSD NVME: Khắc phục triệt để lỗi không nhận diện thẻ CFexpress Type B do đặc thù phân loại Fixed Drive của Windows. Đăng ký trực tiếp Win32 Device Notification (Disk & Volume) và bắt trọn sự kiện cắm/rút trên đầu đọc USB (DBT_DEVNODES_CHANGED).\n• ⚡ DUAL-CHECK THÔNG MINH (SNAPSHOT DIFF & POLLING HEARTBEAT): Đảm bảo 100% không bao giờ bị sót thẻ khi cắm qua đầu đọc, Hub Type-C hay cắm thẻ trước khi mở ứng dụng.\n• 🔒 AUTO-EJECT AN TOÀN CHO THẺ CFEXPRESS & BOX NVME: Tích hợp cơ chế ngắt kết nối an toàn chuẩn Windows Shell Eject native, chống sốc và bảo vệ dữ liệu thẻ nhớ tuyệt đối khi rút thẻ.\n• 🖼️ TỐI ƯU HÓA TAB 2 XEM & LỌC ẢNH SIÊU MƯỢT: Xóa bỏ hoàn toàn hiện tượng đơ giật do re-render vô tận, cuộn trang ảo hóa Virtualized Batching (120 ảnh ban đầu + 80 ảnh mỗi đợt cuộn), nạp preview RAW siêu tốc.\n• 👥 AI GOM CỤM KHUÔN MẶT HIỂN THỊ TRỰC TIẾP TRÊN APP: Nhận diện và gom cụm khuôn mặt trực quan trên giao diện ứng dụng, hoàn toàn không copy hay di chuyển file trong ổ cứng.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.1/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
