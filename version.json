@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.5",
-  "releaseDate": "28/11/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.5 - Khắc Phục Triệt Để Chọn Nhầm Ổ Cứng Nội Bộ & Nâng Cấp Tải Google Drive Siêu Tốc",
-  "changelog": "• 🛡️ KHẮC PHỤC TRIỆT ĐỂ CHỌN NHẦM Ổ CỨNG TRONG MÁY: Chặn đứng tình trạng app tự động chọn phân vùng ổ cứng nội bộ (E:, F:, I:,...) làm nguồn thẻ; chỉ nhận thẻ nhớ thực sự (Removable / CFexpress Type B exFAT/FAT32 có thư mục DCIM).\n• 🚀 XEM TRƯỚC CÂY THƯ MỤC & LỌC FILE DRIVE TRƯỚC KHI TẢI: Hiển thị tổng số file, dung lượng (vd: 450 file · 6.4 GB), lọc nhanh theo loại tệp RAW, JPG, Video hoặc loại bỏ file rác trước khi tải.\n• 💾 LƯU HÀNG ĐỢI KHI TẮT APP & TẠM DỪNG / TIẾP TỤC (PAUSE/RESUME): Lưu toàn bộ tiến trình tải vào máy; khi tắt mở lại app vẫn giữ nguyên hàng đợi để tiếp tục tải tệp dở dang.\n• 📋 BẮT LINK TỰ ĐỘNG TỪ CLIPBOARD & KÉO THẢ (DRAG & DROP): Tự động nhận diện khi copy link Drive (Ctrl+C) hoặc kéo-thả link từ trình duyệt vào cửa sổ ứng dụng.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.5/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "latestVersion": "1.7.6",
+  "releaseDate": "30/11/2026",
+  "title": "Chép Thẻ Nhanh Pro v1.7.6 - Bộ Công Cụ Chẩn Đoán & Đo Tốc Độ & Kiểm Tra Thẻ Thật/Giả Chuyên Nghiệp",
+  "changelog": "• 🩺 TÍCH HỢP BỘ CÔNG CỤ CHECK THẺ NHỚ CHUYÊN NGHIỆP: Nút 'Check Thẻ' ngay tại Nguồn thẻ nhớ Tab 1, mở trung tâm chẩn đoán sức khỏe và hiệu năng toàn diện.\n• ⚡ ĐO TỐC ĐỘ ĐỌC / GHI THỰC TẾ (BENCHMARK): Bỏ qua bộ nhớ đệm Windows (Direct I/O vật lý thật) để đo chính xác tốc độ Ghi tuần tự, Đọc tuần tự, Đọc/Ghi 4K ngẫu nhiên (IOPS) và tự động xếp hạng chuẩn thẻ V30 / V60 / V90 / CFexpress.\n• 🛡️ KIỂM TRA THẺ THẬT / DUNG LƯỢNG ẢO (H2TESTW STYLE): Quét toàn bộ dung lượng trống bằng chuỗi mẫu mã hóa và đối chiếu checksum để cảnh báo thẻ nhái dung lượng ảo chống mất trắng ảnh khi chụp.\n• 📋 XEM THÔNG SỐ PHẦN CỨNG & S.M.A.R.T: Hiển thị đầy đủ Model, Serial phần cứng, Firmware, Bus PCIe/NVMe/USB, Cluster Size (Allocation Unit), Nhiệt độ chip nhớ, Tỷ lệ hao mòn (Wear Level) và bộ đếm lỗi đọc/ghi.\n• 🩺 QUÉT BỀ MẶT AN TOÀN (CHỈ ĐỌC): Đọc quét toàn bộ file ảnh/video đang có trên thẻ để kiểm tra bad sector hoặc file bị corrupt mà không ghi đè dữ liệu.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.6/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
