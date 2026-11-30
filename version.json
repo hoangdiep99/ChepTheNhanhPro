@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.7",
+  "latestVersion": "1.7.8",
   "releaseDate": "30/11/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.7 - Khắc Phục Lỗi Hiển Thị Chữ Trắng Hộp Chọn Thẻ & Dung Lượng",
-  "changelog": "• 🎨 KHẮC PHỤC TRIỆT ĐỂ LỖI CHỮ TRẮNG NỀN TRẮNG: Thiết kế lại toàn bộ hộp chọn (ComboBox) theo chuẩn Dark Theme nguyên bản, loại bỏ lỗi nền trắng khiến không nhìn thấy dòng chữ khi bấm chọn thẻ hoặc chọn dung lượng thử nghiệm.\n• 🩺 BỘ CÔNG CỤ CHECK THẺ NHỚ CHUYÊN NGHIỆP: Nút 'Check Thẻ' tại Tab 1 hỗ trợ đo tốc độ đọc/ghi vật lý thật (Direct I/O), kiểm tra thẻ thật/giả dung lượng ảo (H2testw), quét bề mặt an toàn và đọc S.M.A.R.T.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.7/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "title": "Chép Thẻ Nhanh Pro v1.7.8 - Bổ Sung Bảng Đánh Giá Thẻ & Khuyến Nghị Máy Ảnh Chuyên Nghiệp",
+  "changelog": "• 🎖️ BẢNG ĐÁNH GIÁ CHUYÊN SÂU & KHUYẾN NGHỊ MÁY ẢNH: Tự động phân tích tốc độ đọc/ghi vật lý thật (Direct I/O) để xếp hạng thẻ nhớ (Hạng S/A+/A/B/C/D), đánh giá chi tiết khả năng chụp liên thanh RAW Burst, quay video 4K/8K All-Intra, ước tính thời gian đổ thẻ và tư vấn tương thích chính xác cho các body Nikon/Sony/Canon/Lumix/Fujifilm.\n• 📋 NÚT SAO CHÉP ĐÁNH GIÁ: Cho phép copy toàn bộ kết quả phân tích thẻ vào Clipboard chỉ bằng 1 click để gửi báo cáo hoặc lưu trữ.\n• ⚡ TỐI ƯU HIỂN THỊ: Giao diện trực quan, tự động nhận diện băng thông cổng USB & độ ổn định nguồn điện.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.8/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
