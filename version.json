@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.8",
-  "releaseDate": "30/11/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.8 - Bổ Sung Bảng Đánh Giá Thẻ & Khuyến Nghị Máy Ảnh Chuyên Nghiệp",
-  "changelog": "• 🎖️ BẢNG ĐÁNH GIÁ CHUYÊN SÂU & KHUYẾN NGHỊ MÁY ẢNH: Tự động phân tích tốc độ đọc/ghi vật lý thật (Direct I/O) để xếp hạng thẻ nhớ (Hạng S/A+/A/B/C/D), đánh giá chi tiết khả năng chụp liên thanh RAW Burst, quay video 4K/8K All-Intra, ước tính thời gian đổ thẻ và tư vấn tương thích chính xác cho các body Nikon/Sony/Canon/Lumix/Fujifilm.\n• 📋 NÚT SAO CHÉP ĐÁNH GIÁ: Cho phép copy toàn bộ kết quả phân tích thẻ vào Clipboard chỉ bằng 1 click để gửi báo cáo hoặc lưu trữ.\n• ⚡ TỐI ƯU HIỂN THỊ: Giao diện trực quan, tự động nhận diện băng thông cổng USB & độ ổn định nguồn điện.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.8/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "latestVersion": "1.7.9",
+  "releaseDate": "04/12/2026",
+  "title": "Chép Thẻ Nhanh Pro v1.7.9 - Nâng Cấp Model AI Lọc Ảnh Siêu Tốc & Khắc Phục Đơ Tab Xem Ảnh",
+  "changelog": "• ⚡ NÂNG CẤP MODEL AI INSIGHTFACE TURBO (buffalo_s): Nhanh gấp 3x–5x (20–30ms/ảnh trên GPU DirectML), tối ưu nhận diện mắt nhắm EAR 106 điểm và nụ cười, hỗ trợ đọc RAW đa luồng; cho phép chọn chế độ Siêu Tốc / Cân Bằng / Chuyên Sâu.\n• 🚀 TĂNG TỐC AI QUÉT (OFFLINE WASM + C++ SHARP): Đóng gói sẵn bộ WebAssembly offline (0ms tải mạng) và dùng Sharp C++ thu gọn ảnh 384px siêu tốc trước khi phân tích.\n• 🛠️ KHẮC PHỤC TRIỆT ĐỂ ĐƠ TAB XEM & LỌC ẢNH: Loại bỏ thao tác đọc 512KB đồng bộ từng file RAW khi mở thư mục (mở hàng ngàn ảnh trong chớp mắt) và chuyển nhúng cửa sổ Win32 sang bất đồng bộ (SWP_ASYNCWINDOWPOS), hết hoàn toàn lỗi Not Responding.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.9/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
