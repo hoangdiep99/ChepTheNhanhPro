@@ -124,6 +124,9 @@ public partial class MainWindow : Window
             await CheckForUpdateInternalAsync(isManualCheck: false);
         });
 
+        // 1b. Gửi thống kê lượt mở app ẩn danh (non-blocking, trễ 2.5 giây sau khi cửa sổ hiển thị)
+        Opened += (_, _) => TelemetryService.Instance.ScheduleAppOpen(UpdateService.CurrentVersion, delayMs: 2500);
+
         // 2. Định kỳ kiểm tra cập nhật mỗi 45 phút khi ứng dụng đang chạy
         _periodicUpdateTimer = new Avalonia.Threading.DispatcherTimer
         {
@@ -1283,6 +1286,38 @@ public partial class MainWindow : Window
         });
         guideBorder.Child = guideStack;
         contentStack.Children.Add(guideBorder);
+
+        // Card D: Quyền riêng tư & Thống kê ẩn danh
+        var telemetryBorder = new Border
+        {
+            Background = new SolidColorBrush(Color.Parse("#11141C")),
+            BorderBrush = new SolidColorBrush(Color.Parse("#25324E")),
+            BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(6),
+            Padding = new Thickness(12, 9, 12, 9)
+        };
+        var telemetryStack = new StackPanel { Spacing = 5 };
+        telemetryStack.Children.Add(new TextBlock
+        {
+            Text = "4. THỐNG KÊ SỬ DỤNG & QUYỀN RIÊNG TƯ",
+            FontSize = 11.5,
+            FontWeight = FontWeight.Bold,
+            Foreground = new SolidColorBrush(Color.Parse("#A78BFA"))
+        });
+        var chkTelemetry = new CheckBox
+        {
+            Content = TelemetryService.ToggleLabel,
+            IsChecked = TelemetryService.Instance.IsEnabled,
+            Foreground = new SolidColorBrush(Color.Parse("#E2E8F0")),
+            FontSize = 11.5
+        };
+        chkTelemetry.IsCheckedChanged += (_, _) =>
+        {
+            TelemetryService.Instance.IsEnabled = chkTelemetry.IsChecked == true;
+        };
+        telemetryStack.Children.Add(chkTelemetry);
+        telemetryBorder.Child = telemetryStack;
+        contentStack.Children.Add(telemetryBorder);
 
         scrollViewer.Content = contentStack;
         Grid.SetRow(scrollViewer, 1);

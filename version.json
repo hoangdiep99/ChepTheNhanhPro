@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.9",
-  "releaseDate": "04/12/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.9 - Nâng Cấp Model AI Lọc Ảnh Siêu Tốc & Khắc Phục Đơ Tab Xem Ảnh",
-  "changelog": "• ⚡ NÂNG CẤP MODEL AI INSIGHTFACE TURBO (buffalo_s): Nhanh gấp 3x–5x (20–30ms/ảnh trên GPU DirectML), tối ưu nhận diện mắt nhắm EAR 106 điểm và nụ cười, hỗ trợ đọc RAW đa luồng; cho phép chọn chế độ Siêu Tốc / Cân Bằng / Chuyên Sâu.\n• 🚀 TĂNG TỐC AI QUÉT (OFFLINE WASM + C++ SHARP): Đóng gói sẵn bộ WebAssembly offline (0ms tải mạng) và dùng Sharp C++ thu gọn ảnh 384px siêu tốc trước khi phân tích.\n• 🛠️ KHẮC PHỤC TRIỆT ĐỂ ĐƠ TAB XEM & LỌC ẢNH: Loại bỏ thao tác đọc 512KB đồng bộ từng file RAW khi mở thư mục (mở hàng ngàn ảnh trong chớp mắt) và chuyển nhúng cửa sổ Win32 sang bất đồng bộ (SWP_ASYNCWINDOWPOS), hết hoàn toàn lỗi Not Responding.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.9/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "latestVersion": "1.7.10",
+  "releaseDate": "15/12/2026",
+  "title": "Chép Thẻ Nhanh Pro v1.7.10 - Tích Hợp Thống Kê Lượt Mở App Ẩn Danh & Tối Ưu Hệ Thống",
+  "changelog": "• 📊 TÍCH HỢP THỐNG KÊ LƯỢT MỞ ỨNG DỤNG ẨN DANH (TELEMETRY): Kết nối an toàn tới Cloudflare Analytics Dashboard dùng chung, chỉ ghi nhận sự kiện app_open với mã thiết bị băm SHA-256 1 chiều (không thu thập mã phần cứng gốc hay dữ liệu cá nhân).\n• 🛡️ KHÔNG CHẶN GIAO DIỆN & MINH BẠCH 100%: Chạy ngầm hoàn toàn trên luồng nền (trễ 2.5 giây sau khi mở cửa sổ, timeout 3.5 giây); cho phép người dùng bật/tắt trực tiếp trong mục Thông Tin & Hướng Dẫn Sử Dụng.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.10/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
