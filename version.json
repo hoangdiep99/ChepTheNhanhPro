@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7.10",
-  "releaseDate": "15/12/2026",
-  "title": "Chép Thẻ Nhanh Pro v1.7.10 - Tích Hợp Thống Kê Lượt Mở App Ẩn Danh & Tối Ưu Hệ Thống",
-  "changelog": "• 📊 TÍCH HỢP THỐNG KÊ LƯỢT MỞ ỨNG DỤNG ẨN DANH (TELEMETRY): Kết nối an toàn tới Cloudflare Analytics Dashboard dùng chung, chỉ ghi nhận sự kiện app_open với mã thiết bị băm SHA-256 1 chiều (không thu thập mã phần cứng gốc hay dữ liệu cá nhân).\n• 🛡️ KHÔNG CHẶN GIAO DIỆN & MINH BẠCH 100%: Chạy ngầm hoàn toàn trên luồng nền (trễ 2.5 giây sau khi mở cửa sổ, timeout 3.5 giây); cho phép người dùng bật/tắt trực tiếp trong mục Thông Tin & Hướng Dẫn Sử Dụng.",
-  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.10/CaiDat_ChepTheNhanhPro_Setup.exe",
+  "latestVersion": "1.7.11",
+  "releaseDate": "26/12/2026",
+  "title": "Chép Thẻ Nhanh Pro v1.7.11 - Tùy Biến Bật/Tắt & Đặt Tên Loại Job Tự Do",
+  "changelog": "• 🏷️ TÙY CHỌN BẬT / TẮT LOẠI JOB (MẶC ĐỊNH TẮT): Thêm checkbox cạnh mục Loại Job để mặc định chỉ tạo thư mục gọn theo Ngày + Tên Khách, chỉ gắn thêm Loại Job khi người dùng tích chọn.\n• ✏️ ĐẶT / ĐỔI TÊN LOẠI JOB TÙY Ý: Hỗ trợ gõ trực tiếp tên Loại Job bất kỳ ngay trong ô chọn, tự động lưu tên mới vào danh sách gợi ý (Nhấn Enter / bắt đầu đổ thẻ) và hỗ trợ chuột phải để xóa hoặc khôi phục danh sách mặc định.",
+  "downloadUrlWindows": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.11/CaiDat_ChepTheNhanhPro_Setup.exe",
   "downloadUrlMac": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_AppleSilicon_v1.7.0.dmg",
   "downloadUrlMacIntel": "https://github.com/hoangdiep99/ChepTheNhanhPro/releases/download/v1.7.0/ChepTheNhanhPro_MacOS_Intel_v1.7.0.dmg",
   "isMandatory": false
